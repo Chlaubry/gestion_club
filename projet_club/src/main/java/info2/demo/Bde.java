@@ -6,6 +6,12 @@ public class Bde {
 
     private ArrayList<Personne> liste_club;
 
+    public Bde(float s){
+        solde = s;
+    }
+
+    public Bde(float s, float bC){}
+
     public float getSolde() {
         return solde;
     }

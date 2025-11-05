@@ -7,6 +7,14 @@ public class Club {
     private Personne president;
     private ArrayList<Personne> liste_membre;
 
+    public Club (Personne p){
+        president = p;
+    }
+
+    public Club(Personne p,float nC){}
+
+    public Club(Personne p, float nc, float ba){}
+
     public void changerPresident(Personne p){}
 
     public boolean equals(Object object) {
